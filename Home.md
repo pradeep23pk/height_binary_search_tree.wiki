@@ -5,6 +5,10 @@ if(root==NULL){
 return -1;
 }
 else{
+int lh=getHeight(root->left);
+int rh=getHeight(root->right);
+return max(lh,rh)+1;
+}
 
 
          (9)
